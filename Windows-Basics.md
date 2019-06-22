@@ -2,5 +2,5 @@ The goal of this section is to provide you with information that allows you to u
 
 *   [Drivers and Devices](Drivers-and-Devices)
 *   [Methods of Communication](Methods-of-Communication)
-*   [Device Stacks](device-stacks.html)
-*   [Driver Objects](driver-objects.html)
+*   [Device Stacks](Device-Stacks)
+*   [Driver Objects](Driver-Objects)
