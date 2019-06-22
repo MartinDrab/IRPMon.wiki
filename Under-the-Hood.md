@@ -2,5 +2,5 @@ This section describes how IRPMon (especially its driver part) works internally.
 
 *   [Hook Records](Hook-Rcords).
 *   [Request Monitoring](Request-Monitoring).
-*   [Class Watch](Class-Watch).
+*   [Monitoring Non-existent PnP Drivers](Monitoring-Non-existent-PnP-Drivers).
 *   [Special Requests](Special-Requests).
