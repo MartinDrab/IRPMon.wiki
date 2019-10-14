@@ -8,7 +8,7 @@
   * [Hook Records](Hook-Rcords)
   * [Request Monitoring](Request-Monitoring)
   * [Monitoring Non-existent PnP Drivers](Monitoring-Non-existent-PnP-Drivers)
-  * [Special Requests](Special-Requests)
+  * [Special Requests](SpecialRequests)
 * [User Interface](User-Interface)
   * [Monitoring Drivers and Devices](Monitoring-Drivers-and-Devices)
   * [Watching PnP Drivers](Watching-PnP-Drivers)
