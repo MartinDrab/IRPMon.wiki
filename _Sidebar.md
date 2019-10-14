@@ -9,6 +9,7 @@
   * [Request Monitoring](Request-Monitoring)
   * [Monitoring Non-existent PnP Drivers](Monitoring-Non-existent-PnP-Drivers)
   * [Special Requests](SpecialRequests)
+  * [Filters](Filters)
 * [User Interface](User-Interface)
   * [Monitoring Drivers and Devices](Monitoring-Drivers-and-Devices)
   * [Watching PnP Drivers](Watching-PnP-Drivers)
