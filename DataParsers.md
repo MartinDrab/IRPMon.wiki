@@ -34,7 +34,8 @@ typedef struct _IRPMON_DATA_PARSER {
 ```
 
 The **ParseRoutine** and **FreeRoutine** functions need to have the following signatures:
-```
+
+```c
 typedef struct _DP_REQUEST_EXTRA_INFO {
 	PWCHAR DriverName;
 	PWCHAR DeviceName;
@@ -44,6 +45,7 @@ typedef struct _DP_REQUEST_EXTRA_INFO {
 DWORD cdecl ParseRoutine(const REQUEST_HEADER *Request, const DP_REQUEST_EXTRA_INFO *ExtraInfo, PBOOLEAN Handled, wchar_t ***Names, wchar_t ***Values, size_t *RowCount);
 void cdecl FreeRoutine(wchar_t **Names, wchar_t **Values, size_t Count);
 ```
+
 The incomming request and some extra information (driver name, device name, file name) are reported in the first two arguments. Data associated with the request directly follow its headers (where their amount is also stored).
 
 By setting the **Handled** parameter to a nonzero value the routine signals that it successfully processed the request and the **Names**, **Values** and **RowCount** parameters contain valid data. 
@@ -54,12 +56,12 @@ By setting the **Handled** parameter to a nonzero value the routine signals that
 If no description is available for the parsed data values, the **Names** array address can be set to `NULL`. The IRPMon application handles this case correctly.
 
 The IRPMon application displays the parsed data in the following manner:
-```
-Names[0] : Values[0]
-Names[1] : values[1]
-. . .
-Names[RowCount - 1] : Values[RowCount - 1]
-```
+
+* `Names[0] : Values[0]`
+* `Names[1] : values[1]`
+* . . .
+* `Names[RowCount - 1] : Values[RowCount - 1]`
+
 Each name-value pair is displayed on a single line.
 
 If the parser does not handle given request, it must set the **Handled** parameter to zero (`FALSE`). The IRPMon application then ignores values of the last three parameters and does not call the **FreeRoutine** function. Similar behavior is applied if **ParseRoutine** returns a nonzero value. In that case, howerver, the application may display an error message.
