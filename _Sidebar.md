@@ -10,10 +10,9 @@
   * [Monitoring Non-existent PnP Drivers](Monitoring-Non-existent-PnP-Drivers)
   * [Special Requests](SpecialRequests)
 * [User Interface](User-Interface)
-  * [Monitoring Drivers and Devices](Monitoring-Drivers-  
-  * [Request Filtering](Filters)
-and-Devices)
+  * [Monitoring Drivers and Devices](Monitoring-Drivers-and-Devices)
   * [Watching PnP Drivers](Watching-PnP-Drivers)
+  * [Request Filtering](Filters)
 * For Developers
   * [Data Parsers](DataParsers)
 * Tutorial
