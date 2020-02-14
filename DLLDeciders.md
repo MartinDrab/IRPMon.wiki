@@ -3,9 +3,9 @@
 The DLLDecide filter operator allows users initiated into the art of developing dynamic link libraries to create filters of their own, not restricted by mechanisms described by the Filters page. Also, DLL based decisions are more effective in terms of performance.
 
 Although the filtering graphical user interface suggest the opposite, the DLLDecider operator does not apply to individual columns (as other operators do). Instead, the DLL taking the decision receives the whole request and additional information, such as driver, device, file and process names. The request is given in its raw form and the DLL is responsible for extracting the data it is interested in. The string constant associated with the operator defines name of the DLL and its decision routine in the following format:`
-
+```
 DLLName!RoutineName
-
+```
 If the exclamation mark followed by the routine name is not specified, the application searches for the symbol named DecisionRoutine. The routine is expected to have this declaration:
 ```c
 typedef struct _DLL_DECIDER_DECISION {
