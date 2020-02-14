@@ -15,5 +15,6 @@
   * [Request Filtering](Filters)
 * For Developers
   * [Data Parsers](DataParsers)
+  * [DLL Deciders](DLLDeciders)
 * Tutorial
   * [Keyboard Monitoring](KeyboardMonitoring)
