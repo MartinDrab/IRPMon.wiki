@@ -35,6 +35,10 @@ The Highlight action does not affect the overall decision whether to include or 
 
 In order to get to the form responsible for filter settings, press the **Request -> Filter/Higlight** item in the main menu. All changes made to filters take effect only if you close it via the **Ok** button. This icnludes storing the new settings to disk into the filter.ini file.
 
+![Filter definition window](filter-form.jpg)
+
+**Figure 1:** Filter definition window
+
 To remove a filter, select it and press the **Remove** button. selected filters can be moved up or down the list using buttons with respective names. To add a new filter, define all its characteristics and press **Add**. If the user wants to change attributes of an already existing filter, she needs to select it and use the **Apply** button to make the change.
 
 Filters can be enabled and disabled directly by clicking to checkboxes before their names. Double-clicking to a filter copies all its characteristics into form controls which may be useful when the user intends to create a new filter based on existing one.
