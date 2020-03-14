@@ -45,6 +45,10 @@ Removing a filter that is part of a bigger chain does not break the chain, just 
 
 ## Defining Filters from the Main Window
 
+![Popup menu for quick filtering on the request list view](filter-popup-menu.jpg)
+
+**Figure 2:** Popup menu for quick filtering the request list view
+
 The popup menu associated with the request list view can be used to quickly define filters. It contains three sorts of menuitems allowing the user to include, exclude, or highlight requests based on the value of the selected request and its value for the column where the mouse pointer currently resides. The filters created this way are ephemeral and are applied immediately after pressing the respective menu item. 
 
 Including and excluding filters are placed to the front of the filter list, higlighting ones to its back. Depending on the selected menu item, type of the new filter either equals the type of the selected requests, or applies for all requests.
