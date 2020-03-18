@@ -37,8 +37,8 @@ Address of variable that receives number of structures in the HookedDrivers arra
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The operation completed successfully. |
 | ERROR_NOT_ENOUGH_MEMORY | There is not enough available free memory to perform the operation.  |
 
@@ -54,4 +54,13 @@ the [IRPMonDllDriverHooksFree](Function_IRPMonDllDriverHooksFree) procedure.
 
 * [HOOKED_DRIVER_UMINFO](Type__HOOKED_DRIVER_UMINFO)
 * [IRPMonDllDriverHooksFree](Function_IRPMonDllDriverHooksFree)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

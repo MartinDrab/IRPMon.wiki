@@ -52,3 +52,12 @@ the [IRPMonDllDriverNameWatchEnumFree](Function_IRPMonDllDriverNameWatchEnumFree
 * [DRIVER_NAME_WATCH_RECORD](Type__DRIVER_NAME_WATCH_RECORD)
 * [IRPMonDllDriverNameWatchEnumFree](Function_IRPMonDllDriverNameWatchEnumFree)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

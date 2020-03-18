@@ -24,8 +24,8 @@ void cdecl IRPMonDllUnhookDevice(
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | 
   The operation has succeeded. The devices is not being
   monitored any more. The handle given in the argument is not valid any longer.
@@ -43,4 +43,13 @@ routine needs not to be called since the device handle is automatically invalida
 ## See also
 
 * [IRPMonDllUnhookDriver](Function_IRPMonDllUnhookDriver)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

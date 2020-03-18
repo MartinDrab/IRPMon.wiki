@@ -32,3 +32,12 @@ Number of elements in the array.
 
 * [IRPMonDllClassWatchEnum](Function_IRPMonDllClassWatchEnum)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

@@ -22,3 +22,12 @@ void cdecl IRPMonDllSettingsQuery(
 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

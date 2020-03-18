@@ -40,3 +40,10 @@ Port number (in its string form) at which the instance listens.
 Version of IP protocol used to establish the connection.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll-types.h |
+

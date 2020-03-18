@@ -56,3 +56,10 @@ Length of the driver name, in bytes. The terminating null character is
 The first character of the name. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | kernel-shared.h |
+

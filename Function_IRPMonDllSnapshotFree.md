@@ -37,3 +37,12 @@ of the [IRPMonDllSnapshotRetrieve](Function_IRPMonDllSnapshotRetrieve) call.
 * [IRPMON_DRIVER_INFO](Type__IRPMON_DRIVER_INFO)
 * [IRPMonDllSnapshotRetrieve](Function_IRPMonDllSnapshotRetrieve)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

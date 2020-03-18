@@ -31,8 +31,8 @@ Size of the buffer, in bytes.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | 
   A request has been successfully removed from the queue and
   copied to the given buffer.
@@ -51,4 +51,13 @@ Size of the buffer, in bytes.
 The calling thread must be connected to the IRPMon Event Queue. Otherwise,
 the function fails.
 
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

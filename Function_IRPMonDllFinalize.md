@@ -20,3 +20,12 @@ After calling this routine, no other routine exported by the library can
 be successfully invoked.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

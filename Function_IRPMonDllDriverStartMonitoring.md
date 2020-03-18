@@ -25,8 +25,8 @@ Handle to the hooked driver, returned by a call to the
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The monitoring has successfully started.Events detected by the IRPMon driver are being stored into the event queue. |
 | ERROR_INVALID_HANDLE | The handle supplied in the parameter is not valid. |
 | Other | An error has occurred. |
@@ -54,4 +54,13 @@ function..
 
 * [IRPMonDllDriverStopMonitoring](Function_IRPMonDllDriverStopMonitoring)
 * [IRPMonDllHookDriver](Function_IRPMonDllHookDriver)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

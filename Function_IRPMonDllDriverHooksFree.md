@@ -33,3 +33,12 @@ Number of elements in the array.
 * [HOOKED_DRIVER_UMINFO](Type__HOOKED_DRIVER_UMINFO)
 * [IRPMonDllDriverHooksEnumerate](Function_IRPMonDllDriverHooksEnumerate)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

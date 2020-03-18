@@ -24,8 +24,8 @@ Handle to the hooked driver (returned by a call to the [IRPMonDllHookDriver](Fun
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS |  The monitoring has been successfully stopped for the given driver. |
 | ERROR_INVALID_HANDLE | The handle supplied in the parameter is not valid. |
 | Other | An error has occurred. |
@@ -55,4 +55,13 @@ driver, use the [IRPMonDllUnhookDriver](Function_IRPMonDllUnhookDriver) function
 * [IRPMonDllDriverStartMonitoring](Function_IRPMonDllDriverStartMonitoring)
 * [IRPMonDllHookDriver](Function_IRPMonDllHookDriver)
 * [IRPMonDllUnhookDriver](Function_IRPMonDllUnhookDriver)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

@@ -26,3 +26,10 @@ The type is NTSTATUS.
 The result value is either not yet initialized, or not defined for a given request type.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

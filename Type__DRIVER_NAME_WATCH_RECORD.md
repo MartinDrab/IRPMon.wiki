@@ -21,3 +21,10 @@ name is detected.
 Name of the driver object, in absolute format (Object Manager namespace).
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll-types.h |
+

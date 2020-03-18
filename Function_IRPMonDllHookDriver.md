@@ -55,8 +55,8 @@ This parameter is optional and can be `NULL`.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The hook operation has succeeded.The hook handle is stored in the Driverhandle parameter. |
 | Other | An error occurred. |
 
@@ -83,4 +83,13 @@ Driver names accepted by this function can be obtained from a list of drivers pr
 
 * [IRPMonDllDriverStartMonitoring](Function_IRPMonDllDriverStartMonitoring)
 * [IRPMonDllSnapshotRetrieve](Function_IRPMonDllSnapshotRetrieve)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

@@ -17,8 +17,8 @@ void cdecl IRPMonDllConnect(
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The thread successfully connected to the queue. |
 | Other | An error occurred. |
 
@@ -29,4 +29,13 @@ void cdecl IRPMonDllConnect(
 At most one thread can be connected to the IRPMon Event Queue at any
 moment of time.
 
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

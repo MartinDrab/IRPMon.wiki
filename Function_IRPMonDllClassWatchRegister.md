@@ -69,3 +69,12 @@ by the class watching capability of the IRPMon driver.
 
 * [IRPMonDllDriverNameWatchRegister](Function_IRPMonDllDriverNameWatchRegister)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

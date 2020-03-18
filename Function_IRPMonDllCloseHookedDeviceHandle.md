@@ -29,3 +29,12 @@ caller's code, not in the code of the library or driver.
 TODO: Use the table
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

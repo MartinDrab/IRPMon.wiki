@@ -21,3 +21,10 @@ Number of hooked drivers. Each is represented by a single @link(DRIVER_HOOK_INFO
 Number of hooked devices. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | kernel-shared.h |
+

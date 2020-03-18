@@ -57,3 +57,12 @@ about the usefulness of class watching.
 
 * [IRPMonDllClassWatchRegister](Function_IRPMonDllClassWatchRegister)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

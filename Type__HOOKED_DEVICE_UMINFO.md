@@ -54,3 +54,10 @@ Indicates which types of IRP requests are monitored. THe exact
 Indicates whether the monitoring is active for the device.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

@@ -77,3 +77,10 @@ differs depending the type of the request.
 @todo Dopsat fast I/O
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

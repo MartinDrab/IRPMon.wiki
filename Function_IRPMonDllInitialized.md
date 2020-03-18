@@ -25,3 +25,12 @@ The library is considered initialized if and only if a connection to the IRPMon
 driver device object is established (locally or remotely).
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

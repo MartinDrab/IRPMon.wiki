@@ -15,3 +15,10 @@ Represent an AddDevice event indicating that an AddDevice routine of a
 Request header. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

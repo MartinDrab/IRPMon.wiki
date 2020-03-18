@@ -34,8 +34,8 @@ handle can be then used to control the hooked device.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The handle has been successfully created. |
 | Other | An error occurred |
 
@@ -54,4 +54,13 @@ handle, however, it also unhooks the device represented by the handle.
 * [IRPMonDllCloseHookedDeviceHandle](Function_IRPMonDllCloseHookedDeviceHandle)
 * [IRPMonDllDriverHooksEnumerate](Function_IRPMonDllDriverHooksEnumerate)
 * [IRPMonDllUnhookDevice](Function_IRPMonDllUnhookDevice)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

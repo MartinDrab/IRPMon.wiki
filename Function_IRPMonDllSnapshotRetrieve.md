@@ -33,8 +33,8 @@ Address of variable that receives the number of structures in the array.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The snapshot has been retrieved successfully. |
 | Other | An error occurred. |
 
@@ -50,4 +50,13 @@ it must free it by calling the [IRPMonDllSnapshotFree](Function_IRPMonDllSnapsho
 
 * [IRPMON_DRIVER_INFO](Type__IRPMON_DRIVER_INFO)
 * [IRPMonDllSnapshotFree](Function_IRPMonDllSnapshotFree)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

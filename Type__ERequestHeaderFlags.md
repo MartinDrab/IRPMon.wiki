@@ -63,3 +63,10 @@ processes or currently existing devices and drivers).
 
 * [REQUEST_HEADER.Flags](Type__REQUEST_HEADER)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

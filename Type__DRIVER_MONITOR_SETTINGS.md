@@ -69,3 +69,10 @@ IRPSettings for newly hooked devices.
 FastIoSettings for newly hooked devices.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

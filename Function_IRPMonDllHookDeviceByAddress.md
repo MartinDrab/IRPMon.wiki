@@ -41,8 +41,8 @@ This parameter is optional and can be `NULL`.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The operation has succeeded. The device is now being monitored. |
 | Other | An error occurred |
 
@@ -59,4 +59,13 @@ be hooked. Otherwise, the function fails. Drivers can be hooked by a call to the
 
 * [IRPMonDllHookDriver](Function_IRPMonDllHookDriver)
 * [IRPMonDllSnapshotRetrieve](Function_IRPMonDllSnapshotRetrieve)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

@@ -99,3 +99,10 @@ I/O request packet (IRP).
 Exists only for debugging purposes, should not be ever used.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

@@ -120,3 +120,10 @@ data are stripped to match the limit, if necessary.
 * [IRPMNDRV_SETTINGS.DataStripThreshold](Type__IRPMNDRV_SETTINGS)
 * [IRPMonDllSnapshotRetrieve](Function_IRPMonDllSnapshotRetrieve)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

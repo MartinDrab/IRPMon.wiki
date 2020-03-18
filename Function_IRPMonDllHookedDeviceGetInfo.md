@@ -37,3 +37,12 @@ void cdecl IRPMonDllHookedDeviceGetInfo(
 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

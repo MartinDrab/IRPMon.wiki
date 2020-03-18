@@ -40,3 +40,10 @@ Monitoring settings to apply when the driver with the specified
 name is detected.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll-types.h |
+

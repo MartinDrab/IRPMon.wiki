@@ -51,3 +51,10 @@ The third argument of the operation.
 The fourth argument of the operation. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

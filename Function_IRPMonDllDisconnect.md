@@ -15,9 +15,18 @@ void cdecl IRPMonDllDisconnect(
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The thread successfully disconnected from the queue. |
 | Other | An error occurred. |
 
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

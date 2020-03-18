@@ -34,3 +34,10 @@ Pointer to an array of pointers to @link(IRPMON_DEVICE_INFO) each
 		of entries is reflected by the DeviceCount member. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll-types.h |
+

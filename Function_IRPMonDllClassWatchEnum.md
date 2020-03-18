@@ -51,3 +51,12 @@ Use [IRPMonDllClassWatchEnumFree](Function_IRPMonDllClassWatchEnumFree) to relea
 * [CLASS_WATCH_RECORD](Type__CLASS_WATCH_RECORD)
 * [IRPMonDllClassWatchEnumFree](Function_IRPMonDllClassWatchEnumFree)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

@@ -15,3 +15,12 @@ void cdecl IRPMonDllEmulateProcesses(
 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

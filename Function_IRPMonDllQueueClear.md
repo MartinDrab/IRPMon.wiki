@@ -15,9 +15,18 @@ void cdecl IRPMonDllQueueClear(
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The queue has been successfully cleared. |
 | Other | An error occurred. |
 
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

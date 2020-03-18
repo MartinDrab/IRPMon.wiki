@@ -70,3 +70,12 @@ Use [IRPMonDllDriverNameWatchUnregister](Function_IRPMonDllDriverNameWatchUnregi
 * [IRPMonDllClassWatchRegister](Function_IRPMonDllClassWatchRegister)
 * [IRPMonDllDriverNameWatchUnregister](Function_IRPMonDllDriverNameWatchUnregister)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

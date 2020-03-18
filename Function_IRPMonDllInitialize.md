@@ -28,8 +28,8 @@ IRPMon server instance running on remote machine.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The initialization was successful. |
 | Other | An error occurred. |
 
@@ -40,4 +40,13 @@ IRPMon server instance running on remote machine.
 This routine must be successfully called before any other routine exported
 by the library.
 
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

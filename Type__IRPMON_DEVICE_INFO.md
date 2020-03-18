@@ -28,3 +28,10 @@ Name of the device. If the device has no name, this field points to a null
 	    character. Will never be NULL. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll-types.h |
+

@@ -76,3 +76,10 @@ Value of the Irp->IoStatus.Status after calling the original
 Length of data associated with the request. 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

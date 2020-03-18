@@ -15,15 +15,20 @@
   * [Monitoring Drivers and Devices](Monitoring-Drivers-and-Devices)
   * [Watching PnP Drivers](Watching-PnP-Drivers)
   * [Request Filtering](Filters)
-* For Developers
-  * [Data Parsers](DataParsers)
-  * [DLL Deciders](DLLDeciders)
-* Tutorial
-  * [Keyboard Monitoring](KeyboardMonitoring)
+
+## For Users-Developers
+
+* [Data Parsers](DataParsers)
+* [DLL Deciders](DLLDeciders)
+
+## Tutorial
+
+* [Keyboard Monitoring](KeyboardMonitoring)
 
 ## Public API
 
 ### Functions
+
 * [IRPMonDllClassWatchEnum](Function_IRPMonDllClassWatchEnum)
 * [IRPMonDllClassWatchEnumFree](Function_IRPMonDllClassWatchEnumFree)
 * [IRPMonDllClassWatchRegister](Function_IRPMonDllClassWatchRegister)
@@ -64,6 +69,7 @@
 * [IRPMonDllUnhookDriver](Function_IRPMonDllUnhookDriver)
 
 ### Types
+
 * [_CLASS_WATCH_RECORD](Type__CLASS_WATCH_RECORD)
 * [_DRIVER_MONITOR_SETTINGS](Type__DRIVER_MONITOR_SETTINGS)
 * [_DRIVER_NAME_WATCH_RECORD](Type__DRIVER_NAME_WATCH_RECORD)

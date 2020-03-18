@@ -31,8 +31,8 @@ New values of the monitoring settings for the given driver.
 ## Return Value
 
 
-|  | Description 
-||---|---|
+| Value | Description |
+|---|---|
 | ERROR_SUCCESS | The settings for the given hooked driver has been successfully changed to the new values. |
 | ERROR_INVALID_HANDLE | The handle supplied in the parameter is not valid. |
 | Other | An error has occurred. |
@@ -49,4 +49,13 @@ passed in the Settings parameter takes effect.
 ## See also
 
 * [DRIVER_MONITOR_SETTINGS.MonitorNewDevices](Type__DRIVER_MONITOR_SETTINGS)
+
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
 

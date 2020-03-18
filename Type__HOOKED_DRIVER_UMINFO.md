@@ -60,3 +60,10 @@ An array of @link(HOOKED_DEVICE_UMINFO) structures, each representing one
 monitored device.
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | general-types.h |
+

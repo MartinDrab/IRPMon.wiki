@@ -54,3 +54,12 @@ This routine is exact opposite to [IRPMonDllDriverNameWatchRegister](Function_IR
 
 * [IRPMonDllDriverNameWatchRegister](Function_IRPMonDllDriverNameWatchRegister)
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+

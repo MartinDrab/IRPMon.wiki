@@ -15,3 +15,12 @@ void cdecl IRPMonDllEmulateDriverDevices(
 
 
 
+
+## Requirements
+
+|   |   |
+|---|---|
+| **Header** | irpmondll.h |
+| **Library** | irpmondll.lib |
+| **DLL** | irpmondll.dll |
+
