@@ -9,7 +9,7 @@ Stops monitoring events related to a given driver.
 
 ```c
 void cdecl IRPMonDllDriverStopMonitoring(
-    const long System.Void* Driverhandle
+    System.Void* Driverhandle
    );
 ```
 

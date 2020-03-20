@@ -9,8 +9,8 @@ Releases array of watched classes returned by the [IRPMonDllDriverNameWatchEnum]
 
 ```c
 void cdecl IRPMonDllDriverNameWatchEnumFree(
-    const long _DRIVER_NAME_WATCH_RECORD* Array,
-    const long System.UInt32 Count
+    _DRIVER_NAME_WATCH_RECORD* Array,
+    long System.UInt32 Count
    );
 ```
 

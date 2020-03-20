@@ -9,8 +9,8 @@ Open a handle to a given device monitored by the IRPMon driver.
 
 ```c
 void cdecl IRPMonDllOpenHookedDevice(
-    const long System.Void* ObjectId,
-    const long System.Void** Handle
+    System.Void* ObjectId,
+    System.Void** Handle
    );
 ```
 

@@ -10,8 +10,8 @@ a driver with the given name when its presence is detected.
 
 ```c
 void cdecl IRPMonDllDriverNameWatchRegister(
-    const long System.Char* DriverName,
-    const long _DRIVER_MONITOR_SETTINGS* MonitorSettings
+    System.Char* DriverName,
+    _DRIVER_MONITOR_SETTINGS* MonitorSettings
    );
 ```
 

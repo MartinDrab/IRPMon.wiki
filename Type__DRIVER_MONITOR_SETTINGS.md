@@ -1,10 +1,27 @@
-# _DRIVER_MONITOR_SETTINGS structure
+# _DRIVER_MONITOR_SETTINGS struct
 
 ## Summary
 
 
 Defines driver monitoring settings
 
+
+## Definition
+
+```c
+typedef struct _DRIVER_MONITOR_SETTINGS {
+    BOOLEAN MonitorNewDevices;
+    BOOLEAN MonitorAddDevice;
+    BOOLEAN MonitorStartIo;
+    BOOLEAN MonitorUnload;
+    BOOLEAN MonitorFastIo;
+    BOOLEAN MonitorIRP;
+    BOOLEAN MonitorIRPCompletion;
+    BOOLEAN MonitorData;
+    UCHAR IRPSettings[0x1b + 1];
+    UCHAR FastIoSettings[FastIoMax];
+} DRIVER_MONITOR_SETTINGS, *PDRIVER_MONITOR_SETTINGS;
+```
 
 ## Members
 

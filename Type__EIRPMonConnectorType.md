@@ -1,4 +1,4 @@
-# _EIRPMonConnectorType enumeration
+# _EIRPMonConnectorType enum
 
 ## Summary
 
@@ -7,12 +7,22 @@ Defines how the IRPMon library should connect
 to the driver instance.
 
 
+## Definition
+
+```c
+typedef enum _EIRPMonConnectorType {
+    ictNone = 0,
+    ictDevice = 1,
+    ictNetwork = 2,
+} EIRPMonConnectorType, *PEIRPMonConnectorType;
+```
+
 ## Values
 
-### ictNetwork
+### ictNone
 
 
-Connect to an IRPMon instance running on a remote computer.
+This value should never be used.
 
 
 ### ictDevice
@@ -21,23 +31,10 @@ Connect to an IRPMon instance running on a remote computer.
 Connect to device object of the locally installed IRPMon driver.
 
 
-### ictNone
+### ictNetwork
 
 
-This value should never be used.
-
-
-### _DRIVER_NAME_WATCH_RECORD.DriverName
-
-
-Name of the driver object, in absolute format (Object Manager namespace).
-
-
-### _DRIVER_NAME_WATCH_RECORD.MonitorSettings
-
-
-Monitoring settings to apply when the driver with the specified
-name is detected.
+Connect to an IRPMon instance running on a remote computer.
 
 
 

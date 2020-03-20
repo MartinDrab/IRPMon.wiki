@@ -1,10 +1,24 @@
-# _HOOKED_DEVICE_UMINFO structure
+# _HOOKED_DEVICE_UMINFO struct
 
 ## Summary
 
 
 Contains information about one device monitored by the IRPMon driver.
 
+
+## Definition
+
+```c
+typedef struct _HOOKED_DEVICE_UMINFO {
+    PVOID ObjectId;
+    PVOID DeviceObject;
+    PWCHAR DeviceName;
+    ULONG DeviceNameLen;
+    UCHAR FastIoSettings[FastIoMax];
+    UCHAR IRPSettings[0x1b + 1];
+    BOOLEAN MonitoringEnabled;
+} HOOKED_DEVICE_UMINFO, *PHOOKED_DEVICE_UMINFO;
+```
 
 ## Members
 

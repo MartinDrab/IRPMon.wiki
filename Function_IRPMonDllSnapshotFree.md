@@ -9,8 +9,8 @@
 
 ```c
 void cdecl IRPMonDllSnapshotFree(
-    const long _IRPMON_DRIVER_INFO** DriverInfo,
-    const long System.UInt32 Count
+    _IRPMON_DRIVER_INFO** DriverInfo,
+    long System.UInt32 Count
    );
 ```
 

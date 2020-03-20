@@ -9,7 +9,7 @@ Closes a handle to a given driver monitored by the IRPMon.
 
 ```c
 void cdecl IRPMonDllCloseHookedDriverHandle(
-    const long System.Void* Handle
+    System.Void* Handle
    );
 ```
 

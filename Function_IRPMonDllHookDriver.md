@@ -9,11 +9,11 @@ Given name of its object, the routine hooks a driver in order to monitor request
 
 ```c
 void cdecl IRPMonDllHookDriver(
-    const long System.Char* DriverName,
-    const long _DRIVER_MONITOR_SETTINGS* MonitorSettings,
-    const long System.Byte DeviceExtensionHook,
-    const long System.Void** DriverHandle,
-    const long System.Void** ObjectId
+    System.Char* DriverName,
+    _DRIVER_MONITOR_SETTINGS* MonitorSettings,
+    System.Byte DeviceExtensionHook,
+    System.Void** DriverHandle,
+    System.Void** ObjectId
    );
 ```
 

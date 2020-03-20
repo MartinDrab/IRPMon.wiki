@@ -8,8 +8,8 @@
 
 ```c
 void cdecl IRPMonDllSettingsSet(
-    const long _IRPMNDRV_SETTINGS* Settings,
-    const long System.Byte Save
+    _IRPMNDRV_SETTINGS* Settings,
+    System.Byte Save
    );
 ```
 

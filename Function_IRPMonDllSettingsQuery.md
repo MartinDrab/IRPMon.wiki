@@ -8,7 +8,7 @@
 
 ```c
 void cdecl IRPMonDllSettingsQuery(
-    const long _IRPMNDRV_SETTINGS* Settings
+    _IRPMNDRV_SETTINGS* Settings
    );
 ```
 

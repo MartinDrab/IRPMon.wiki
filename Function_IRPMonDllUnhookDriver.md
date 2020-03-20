@@ -9,7 +9,7 @@ Unhooks a given driver.
 
 ```c
 void cdecl IRPMonDllUnhookDriver(
-    const long System.Void* HookHandle
+    System.Void* HookHandle
    );
 ```
 

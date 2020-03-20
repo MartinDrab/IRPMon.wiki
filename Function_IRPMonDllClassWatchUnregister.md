@@ -9,9 +9,9 @@ Stops watching a given device setup class from specific filter position.
 
 ```c
 void cdecl IRPMonDllClassWatchUnregister(
-    const long System.Char* ClassGuid,
-    const long System.Byte UpperFilter,
-    const long System.Byte Beginning
+    System.Char* ClassGuid,
+    System.Byte UpperFilter,
+    System.Byte Beginning
    );
 ```
 

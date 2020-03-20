@@ -9,8 +9,8 @@ Releases array of watched classes returned by the [IRPMonDllClassWatchEnum](Func
 
 ```c
 void cdecl IRPMonDllClassWatchEnumFree(
-    const long _CLASS_WATCH_RECORD* Array,
-    const long System.UInt32 Count
+    _CLASS_WATCH_RECORD* Array,
+    long System.UInt32 Count
    );
 ```
 

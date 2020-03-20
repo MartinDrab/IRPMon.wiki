@@ -16,9 +16,9 @@ its AddDevice routine will be invoked when a new device of that class appears in
 
 ```c
 void cdecl IRPMonDllClassWatchRegister(
-    const long System.Char* ClassGuid,
-    const long System.Byte UpperFilter,
-    const long System.Byte Beginning
+    System.Char* ClassGuid,
+    System.Byte UpperFilter,
+    System.Byte Beginning
    );
 ```
 

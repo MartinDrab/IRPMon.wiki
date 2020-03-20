@@ -1,10 +1,27 @@
-# _REQUEST_HEADER structure
+# _REQUEST_HEADER struct
 
 ## Summary
 
 
 Header, containing information common for all request types.
 
+
+## Definition
+
+```c
+typedef struct _REQUEST_HEADER {
+    LARGE_INTEGER Time;
+    ERequesttype Type;
+    ULONG Id;
+    PVOID Device;
+    PVOID Driver;
+    HANDLE ProcessId;
+    HANDLE ThreadId;
+    USHORT Flags;
+    UCHAR Irql;
+    ERequest ResultType;
+} REQUEST_HEADER, *PREQUEST_HEADER;
+```
 
 ## Members
 

@@ -1,4 +1,4 @@
-# _CLASS_WATCH_RECORD structure
+# _CLASS_WATCH_RECORD struct
 
 ## Summary
 
@@ -6,6 +6,17 @@
 Contains information about one device setup class watched by the
 IRPMon driver.
 
+
+## Definition
+
+```c
+typedef struct _CLASS_WATCH_RECORD {
+    GUID ClassGuid;
+    PWCHAR ClassGuidString;
+    BOOLEAN UpperFilter;
+    BOOLEAN Beginning;
+} CLASS_WATCH_RECORD, *PCLASS_WATCH_RECORD;
+```
 
 ## Members
 

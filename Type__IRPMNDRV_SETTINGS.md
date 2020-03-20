@@ -1,10 +1,31 @@
-# _IRPMNDRV_SETTINGS structure
+# _IRPMNDRV_SETTINGS struct
 
 ## Summary
 
 
 Global IRPMon driver statistics and settings.
 
+
+## Definition
+
+```c
+typedef struct _IRPMNDRV_SETTINGS {
+    volatile LONG ReqQueueLastRequestId;
+    volatile LONG ReqQueueLength;
+    volatile LONG ReqQueueNonPagedLength;
+    volatile LONG ReqQueuePagedLength;
+    BOOLEAN ReqQueueConnected;
+    BOOLEAN ReqQueueClearOnDisconnect;
+    BOOLEAN ReqQueueCollectWhenDisconnected;
+    BOOLEAN ProcessEventsCollect;
+    BOOLEAN FileObjectEventsCollect;
+    BOOLEAN DriverSnapshotEventsCollect;
+    BOOLEAN ProcessEmulateOnConnect;
+    BOOLEAN DriverSnapshotOnConnect;
+    ULONG DataStripThreshold;
+    BOOLEAN StripData;
+} IRPMNDRV_SETTINGS, *PIRPMNDRV_SETTINGS;
+```
 
 ## Members
 

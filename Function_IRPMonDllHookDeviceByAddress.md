@@ -9,9 +9,9 @@ Starts monitoring events related to a given device, identified by its device obj
 
 ```c
 void cdecl IRPMonDllHookDeviceByAddress(
-    const long System.Void* DeviceObject,
-    const long System.Void** HookHandle,
-    const long System.Void** ObjectId
+    System.Void* DeviceObject,
+    System.Void** HookHandle,
+    System.Void** ObjectId
    );
 ```
 

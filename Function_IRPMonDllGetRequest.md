@@ -9,8 +9,8 @@ Removes a request from the IRPMon Event Queue and copies it to a given buffer.
 
 ```c
 void cdecl IRPMonDllGetRequest(
-    const long _REQUEST_HEADER* Request,
-    const long System.UInt32 Size
+    _REQUEST_HEADER* Request,
+    long System.UInt32 Size
    );
 ```
 

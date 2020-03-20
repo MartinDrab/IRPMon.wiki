@@ -15,8 +15,8 @@ Individual drivers and their devices are identified by their addresses, and name
 
 ```c
 void cdecl IRPMonDllDriverHooksEnumerate(
-    const long _HOOKED_DRIVER_UMINFO** HookedDrivers,
-    const long System.UInt32 *Count
+    _HOOKED_DRIVER_UMINFO** HookedDrivers,
+    long System.UInt32 *Count
    );
 ```
 

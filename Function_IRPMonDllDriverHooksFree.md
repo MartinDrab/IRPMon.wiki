@@ -9,8 +9,8 @@ Frees information returned by the [IRPMonDllDriverHooksEnumerate](Function_IRPMo
 
 ```c
 void cdecl IRPMonDllDriverHooksFree(
-    const long _HOOKED_DRIVER_UMINFO* HookedDrivers,
-    const long System.UInt32 Count
+    _HOOKED_DRIVER_UMINFO* HookedDrivers,
+    long System.UInt32 Count
    );
 ```
 

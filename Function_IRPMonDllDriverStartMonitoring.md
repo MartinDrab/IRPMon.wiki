@@ -9,7 +9,7 @@ Starts monitoring of a driver.
 
 ```c
 void cdecl IRPMonDllDriverStartMonitoring(
-    const long System.Void* Driverhandle
+    System.Void* Driverhandle
    );
 ```
 

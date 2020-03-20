@@ -1,10 +1,25 @@
-# _HOOKED_DRIVER_UMINFO structure
+# _HOOKED_DRIVER_UMINFO struct
 
 ## Summary
 
 
 Contains information about one driver hooked by the IRPMon driver.
 
+
+## Definition
+
+```c
+typedef struct _HOOKED_DRIVER_UMINFO {
+    PVOID ObjectId;
+    PVOID DriverObject;
+    PWCHAR DriverName;
+    ULONG DriverNameLen;
+    BOOLEAN MonitoringEnabled;
+    BOOLEAN DeviceExtensionHooks;
+    ULONG NumberOfHookedDevices;
+    PHOOKED_DEVICE_UMINFO HookedDevices;
+} HOOKED_DRIVER_UMINFO, *PHOOKED_DRIVER_UMINFO;
+```
 
 ## Members
 
@@ -59,6 +74,10 @@ Number of devices, monitored by the IRPMon driver (not including the new ones).
 An array of @link(HOOKED_DEVICE_UMINFO) structures, each representing one
 monitored device.
 
+
+## See also
+
+* [_HOOKED_DEVICE_UMINFO](Type__HOOKED_DEVICE_UMINFO)
 
 
 ## Requirements

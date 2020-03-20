@@ -1,17 +1,9 @@
-# _REQUEST_UNLOAD structure
+# _REQUEST_UNLOAD type
 
 ## Summary
 
 
 Represents an event reporting a driver unload. 
-
-
-## Members
-
-### Header
-
-
-Request header. 
 
 
 

@@ -1,10 +1,19 @@
-# _IRPMON_INIT_INFO structure
+# _IRPMON_INIT_INFO struct
 
 ## Summary
 
 
 Information required to initialize the IRPMon library.
 
+
+## Definition
+
+```c
+typedef struct _IRPMON_INIT_INFO {
+    E ConnectorType;
+    IRPMON_INIT_INFO_DATA Data;
+} IRPMON_INIT_INFO, *PIRPMON_INIT_INFO;
+```
 
 ## Members
 
@@ -14,31 +23,15 @@ Information required to initialize the IRPMon library.
 Defines how to connect to the driver instance.
 
 
-### <unnamed-tag>._IRPMON_DEVICE_INIT_INFO.DeviceName
+### Data
 
 
-Specifies name of the device object belonging to the
-local IRPMon driver.
+Data specific to the selected connection type.
 
 
-### <unnamed-tag>._IRPMON_NETWORK_INIT_INFO.Address
+## See also
 
-
-Domain or IP address where the remote IRPMon instance
-is running.
-
-
-### <unnamed-tag>._IRPMON_NETWORK_INIT_INFO.Service
-
-
-Port number (in its string form) at which the instance listens.
-
-
-### <unnamed-tag>._IRPMON_NETWORK_INIT_INFO.AddressFamily
-
-
-Version of IP protocol used to establish the connection.
-
+* [_IRPMON_INIT_INFO_DATA](Type__IRPMON_INIT_INFO_DATA)
 
 
 ## Requirements

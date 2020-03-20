@@ -9,8 +9,8 @@ Enumerates device setup classes watched by the IRPMon driver.
 
 ```c
 void cdecl IRPMonDllClassWatchEnum(
-    const long _CLASS_WATCH_RECORD** Array,
-    const long System.UInt32 *Count
+    _CLASS_WATCH_RECORD** Array,
+    long System.UInt32 *Count
    );
 ```
 

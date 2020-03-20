@@ -9,7 +9,7 @@ Stops watching for driver with given name.
 
 ```c
 void cdecl IRPMonDllDriverNameWatchUnregister(
-    const long System.Char* DriverName
+    System.Char* DriverName
    );
 ```
 

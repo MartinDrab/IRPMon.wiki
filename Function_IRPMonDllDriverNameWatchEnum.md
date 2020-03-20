@@ -9,8 +9,8 @@ Enumerates names of drivers on the watch list.
 
 ```c
 void cdecl IRPMonDllDriverNameWatchEnum(
-    const long _DRIVER_NAME_WATCH_RECORD** Array,
-    const long System.UInt32 *Count
+    _DRIVER_NAME_WATCH_RECORD** Array,
+    long System.UInt32 *Count
    );
 ```
 

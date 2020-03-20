@@ -11,7 +11,7 @@ IRPMon driver.
 
 ```c
 void cdecl IRPMonDllInitialize(
-    const long _IRPMON_INIT_INFO *Info
+    const _IRPMON_INIT_INFO *Info
    );
 ```
 
@@ -40,6 +40,10 @@ IRPMon server instance running on remote machine.
 This routine must be successfully called before any other routine exported
 by the library.
 
+
+## See also
+
+* [_IRPMON_INIT_INFO](Type__IRPMON_INIT_INFO)
 
 
 ## Requirements

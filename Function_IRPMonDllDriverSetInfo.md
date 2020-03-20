@@ -9,8 +9,8 @@ Changes monitoring settings for a given driver and its devices.
 
 ```c
 void cdecl IRPMonDllDriverSetInfo(
-    const long System.Void* DriverHandle,
-    const long _DRIVER_MONITOR_SETTINGS* Settings
+    System.Void* DriverHandle,
+    _DRIVER_MONITOR_SETTINGS* Settings
    );
 ```
 

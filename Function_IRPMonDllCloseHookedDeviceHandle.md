@@ -9,7 +9,7 @@ Closes a handle to a given device monitored by the IRPMon.
 
 ```c
 void cdecl IRPMonDllCloseHookedDeviceHandle(
-    const long System.Void* Handle
+    System.Void* Handle
    );
 ```
 

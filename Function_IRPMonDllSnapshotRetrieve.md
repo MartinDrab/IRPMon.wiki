@@ -9,8 +9,8 @@ Retrieves information about driver and device objects currently present in the s
 
 ```c
 void cdecl IRPMonDllSnapshotRetrieve(
-    const long _IRPMON_DRIVER_INFO*** DriverInfo,
-    const long System.UInt32 *InfoCount
+    _IRPMON_DRIVER_INFO*** DriverInfo,
+    long System.UInt32 *InfoCount
    );
 ```
 

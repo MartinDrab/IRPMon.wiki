@@ -9,7 +9,7 @@ Stops monitoring events related to a given device object.
 
 ```c
 void cdecl IRPMonDllUnhookDevice(
-    const long System.Void* HookHandle
+    System.Void* HookHandle
    );
 ```
 

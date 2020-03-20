@@ -1,4 +1,4 @@
-# _ERequestType enumeration
+# _ERequestType enum
 
 ## Summary
 
@@ -6,24 +6,87 @@
 Type of request reported by the IRPMon driver.
 
 
+## Definition
+
+```c
+typedef enum _ERequestType {
+    erpUndefined = 0,
+    ertIRP = 1,
+    ertIRPCompletion = 2,
+    ertAddDevice = 3,
+    ertDriverUnload = 4,
+    ertFastIo = 5,
+    ertStartIo = 6,
+    ertDriverDetected = 7,
+    ertDeviceDetected = 8,
+    ertFileObjectNameAssigned = 9,
+    ertFileObjectNameDeleted = 10,
+    ertProcessCreated = 11,
+    ertProcessExitted = 12,
+    ertImageLoad = 13,
+} ERequestType, *PERequestType;
+```
+
 ## Values
 
-### ertImageLoad
+### erpUndefined
 
 
-A PE image (EXE, DLL or driver) was mapped into memory.
+Exists only for debugging purposes, should not be ever used.
 
 
-### ertProcessExitted
+### ertIRP
 
 
-An existing process has terminated. 
+I/O request packet (IRP).
 
 
-### ertProcessCreated
+### ertIRPCompletion
 
 
-New process has been created. 
+An IRP is completed.
+
+
+### ertAddDevice
+
+
+Driver's AddDevice routine was called in order to inform the driver about a newly detected device.
+
+
+### ertDriverUnload
+
+
+A driver was unloaded.
+
+
+### ertFastIo
+
+
+A fast I/O request was serviced by a driver.
+
+
+### ertStartIo
+
+
+Driver's StartIo routine was invoked.
+
+
+### ertDriverDetected
+
+
+A previously unknown driver was detected. 
+
+
+### ertDeviceDetected
+
+
+A previously unknown device was detected. 
+
+
+### ertFileObjectNameAssigned
+
+
+A file object just got its file name
 
 
 ### ertFileObjectNameDeleted
@@ -39,64 +102,22 @@ and completed for the file object.
 
 
 
-### ertFileObjectNameAssigned
+### ertProcessCreated
 
 
-A file object just got its file name
+New process has been created. 
 
 
-### ertDeviceDetected
+### ertProcessExitted
 
 
-A previously unknown device was detected. 
+An existing process has terminated. 
 
 
-### ertDriverDetected
+### ertImageLoad
 
 
-A previously unknown driver was detected. 
-
-
-### ertStartIo
-
-
-Driver's StartIo routine was invoked.
-
-
-### ertFastIo
-
-
-A fast I/O request was serviced by a driver.
-
-
-### ertDriverUnload
-
-
-A driver was unloaded.
-
-
-### ertAddDevice
-
-
-Driver's AddDevice routine was called in order to inform the driver about a newly detected device.
-
-
-### ertIRPCompletion
-
-
-An IRP is completed.
-
-
-### ertIRP
-
-
-I/O request packet (IRP).
-
-
-### erpUndefined
-
-
-Exists only for debugging purposes, should not be ever used.
+A PE image (EXE, DLL or driver) was mapped into memory.
 
 
 
