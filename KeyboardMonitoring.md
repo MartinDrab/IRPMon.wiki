@@ -18,14 +18,14 @@ To start monitoring keyboard events, we need to run IRPMon and select the **Sele
 ![Hooking laptop's PS/2 keyboard](keyboard-3.jpg)  
 **Figure 3:** Hooking laptop's PS/2 keyboard
 
-To actually receive events, we also need to check the **Capture Events** menu item in the **Monitoring** submenu. After that, the kernel driver enumerates all running processes and reports them in form of individual events. We use the **Clear** menu item to get rid of them.
+To actually receive events, we also need to check the **Capture Events** menu item in the **Monitoring** submenu. After that, the kernel driver enumerates all running processes and reports them in form of individual events. We use the **Clear** menu item to get rid of them. Also, I have extensively used the **Columns** submenu to hide columns that are not useful for our case.
 
-Now, let's press a key X on the PS/2 keyboard. We can see that kbdclass is queried for keyboard events by an IRP_MJ_READ IRP. An interesting fact is that the driver pends an incomming IRP until a keyboard event occurs. That explains why the last event reported by IRPMon is an incomming read IRP - this IRP waits for a future keyboard event. 
+Now, let's press a key X on the PS/2 keyboard. We can see that kbdclass is queried for keyboard events by an `IRP_MJ_READ` IRP. An interesting fact is that the driver pends such an incomming IRP until a keyboard event occurs. That explains why the last event reported by IRPMon is an incomming read IRP - this IRP waits for a future keyboard event. This explains why the first event IRPMon reports is IRP completion.
 
 ![Monitoring press and release of the X key](keyboard-4.jpg)  
 **Figure 4:** Monitoring press and release of the X key
 
-Also, such theory explains why the events reported during the first X press differ from those reported for the second one. When the X key was pressed for the first time, kbdclass just completed a pending IRP. Since this IRP arrived to the driver way before IRPMon started its actions, the tool does not see completion of this IRP. However, it sees a new read IRP sent by the kernel to receive future event, which is a release of the X key. 
+**Note:** Since IRPMon can catch the completion event only for IRPs it intercepts on their way down the device stack, it can even miss completion of the first read IRP since this IRP was sent to kbdclass way before the monitoring started. Figure 4 does not cover this case.
 
 As we can see, key press and key releases are treated as distinct events. That allows the software to easily detect when multiple keys are pressed at once. The hardware (the PS/2 interface at least) reports these events as distinct too.
 
