@@ -1,7 +1,10 @@
 
 In this tutorial, we will use IRPMon to monitor keyboard events in order to discover how Windows handles keyboard at the level of the Keyboard Class Driver (kbdclass.sys).
 
-The Keyboard Class Driver is registered as an upper filter for the Keyboard device class which means it gets notified whenever a new keyboard is connected to the computer regardless of the connecting interface. Since the main goal of the driver is presenting an unified keyboard interface to upper layers of the operating system, it never misses a chance to attach to and monitor events emitted by the newly connected device.
+As Figure 1 shows, the Keyboard Class Driver is registered as an upper filter for the Keyboard device class which means it gets notified whenever a new keyboard is connected to the computer regardless of the connecting interface. Since the main goal of the driver is presenting an unified keyboard interface to upper layers of the operating system, it never misses a chance to attach to and monitor events emitted by the newly connected device.
+
+![The Keyboard Class Driver is an upper filter for the Keyboard device setup class](keyboard-1.jpg)  
+**Figure 1:** The Keyboard Class Driver is an upper filter for the Keyboard device setup class
 
 We will use IRPMon to monitor how the upper layers of the system communicates with kbdclass to obtain information about users keyboard activity. This can be seen as key logging, an activity usually performed by malware. However, nobody ever claimed that IRPmon can be used only to accomplish clearly nice things only. In addition, kbdclass is not a good place for keyloggers, if their authors need accurate results.
 
