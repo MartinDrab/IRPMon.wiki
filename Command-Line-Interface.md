@@ -30,11 +30,38 @@ The output format is determined by the letter before the colon:
 - `T` is a simple text format where each line contains one name-value pair. This format is easily readable by human users, however, is hardly useful for anything also.
 - `J` instructs `irpmonc` to output each request as a JSON object. One request is printed per line. This format is expected to be useful in some automatic post-processing.
 
-To output to the standard output, specify `-` as file name.
+To output to the standard output, specify `-` as file name. If no output is specified, `irpmonc` just does operations, such as driver (un)hooking and driver name watch (un)registration; it does not processes requests from the input.
 
 ## Hooking Drivers and Devices
 
-## Driver Name Watches
+Hooking drivers can be done via the `--hook-driver` commands. As shown below, its capabilities are rather broad.
+```
+--hook-driver=[I][C][F][A][S][U][N][D][W][E][a]:<drivername>
+```
+Drivers are always hooked by their object names. Multiple letters may be specified before the colon, allowing to alter the following monitoring options:
+- **I**RPs (`I`),
+- IRP **c**ompletions (`C`),
+- **F**ast I/O callbacks (`F`),
+- **A**ddDevice callbacks for PnP drivers (`A`),
+- **S**tartIo callback (`S`),
+- driver **u**nload (`U`).
+
+Use `a` to hook **a**ll devices currently managed by the target driver. To monitor only devices **n**ewly created by the driver in the future, specify `N`.  The `E` character causes a **device extension**-based hook, rather than standard IRP one which may bypass Patchguard.
+
+If the target driver is not loaded yet, you may specify `W`. In that case, a driver name **w**atch is registered and the driver is hooked when its presence is detected.
+
+Use the `--unhook-driver` command to unhook a driver. To unregister a driver name watch, specify the `W` character.
+```
+--unhook-driver=[W]:<drivername>
+```
+
+Commands for hooking and unhooking individual devices have the same syntax. You must specify either `A` or `N` to determine whether `irpmonc` should search for the target device by its name or address.
+```
+--hook-device=<A|N>:<devicename|address>
+--unhook-device=<A|N>:<devicename|address>
+```
+
+Keep in mind that it is possible to hook a device object only if its parent driver is also hooked. `irpmonc` always hooks drivers before attempting to hook any device directly. Also, when a driver is unhooked, all its devices are automatically unhooked as well.
 
 ## GLobal Driver Settings
 
