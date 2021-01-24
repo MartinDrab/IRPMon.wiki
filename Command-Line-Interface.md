@@ -45,6 +45,7 @@ Drivers are always hooked by their object names. Multiple letters may be specifi
 - **A**ddDevice callbacks for PnP drivers (`A`),
 - **S**tartIo callback (`S`),
 - driver **u**nload (`U`).
+- associate extra **d**ata with requests, i,e. bytes being read or written (`D`).
 
 Use `a` to hook **a**ll devices currently managed by the target driver. To monitor only devices **n**ewly created by the driver in the future, specify `N`.  The `E` character causes a **device extension**-based hook, rather than standard IRP one which may bypass Patchguard.
 
@@ -63,7 +64,25 @@ Commands for hooking and unhooking individual devices have the same syntax. You 
 
 Keep in mind that it is possible to hook a device object only if its parent driver is also hooked. `irpmonc` always hooks drivers before attempting to hook any device directly. Also, when a driver is unhooked, all its devices are automatically unhooked as well.
 
-## GLobal Driver Settings
+## Global Driver Settings
+
+Most of the global settings are of boolean type. To change a setting, specify the following on the command line:
+```
+--setting=<0|no|false|1|yes|true>
+```
+Use **1**, **yes** or **true** to change the boolean value to true and **0**, **no** or **false** to set it to false. The following table lists all available settings. They are specified without the `--` prefix.
+
+| Setting | Description |
+|---------|-------------|
+| `clear-on-disconnect` | Clear the driver event queue after disconnecting it. |
+| `process-events` | Report process creating, terminating and PE image loads. |
+| `file-object-events` | Report mappings between file objects and their names in order to track file names accross multiple operations. |
+| `snapshot-events` | Report new driver and device objects detected by the driver. |
+| `strip-data` | Truncate data associated with individual requests up to a limit specified by the `--strip-threshold=<sizeinbytes>` parameter. |
+| `boot-log` | Enable boot logging. You also may need to change the start type of the driver service (`irpmndrv`) to appropriate value. `irpmonc` does not do that. |
+| `save-settings` | Instructs the driver to save new settings into registry to preserve them accross system reboots or driver unloads. |
+
+Global driver settings are automatically displayed by `irpmonc` on the standard error output during its startup, unless a file-based input is specified.
 
 ## Example
 
