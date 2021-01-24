@@ -15,6 +15,7 @@
   * [Monitoring Drivers and Devices](Monitoring-Drivers-and-Devices)
   * [Watching PnP Drivers](Watching-PnP-Drivers)
   * [Request Filtering](Filters)
+* [Command Line Interface](Command-Line-Interface)
 
 ## For Users-Developers
 
