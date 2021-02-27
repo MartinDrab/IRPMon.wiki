@@ -6,7 +6,10 @@ More precisely, the console application is capable of the following tasks:
 - hooking and unhooking drivers and devices,
 - registering and unregistering driver name watches,
 - reading and modifying global driver settings,
-- retrieving requests (from the driver or a file) and sending them to other places (standard output or a file) in different formats (binary, text or JSON).
+- retrieving requests (from the driver or a file) and sending them to other places (standard output or a file) in different formats (binary, text or JSON),
+- loading and unloading the driver,
+- stopping another `irpmonc` instances,
+- alter debug symbol settings.
 
 ## Specifying Input
 
@@ -75,14 +78,35 @@ Use **1**, **yes** or **true** to change the boolean value to true and **0**, **
 | Setting | Description |
 |---------|-------------|
 | `clear-on-disconnect` | Clear the driver event queue after disconnecting it. |
+| `collect-disconnected` | Instruct the driver to collect events even if no one is connected ti its device. |
 | `process-events` | Report process creating, terminating and PE image loads. |
-| `file-object-events` | Report mappings between file objects and their names in order to track file names accross multiple operations. |
 | `snapshot-events` | Report new driver and device objects detected by the driver. |
+| `file-object-events` | Report mappings between file objects and their names in order to track file names accross multiple operations. |
+| `process-emulate` | Emulate process creation and image load events after successful connection to the driver. This allows the appplication to enumerate running processes and their modules |
+| `snapshot-emulate` | Emulate driver and device detection events in order to comforably enumerate all existing device and driver objects. |
 | `strip-data` | Truncate data associated with individual requests up to a limit specified by the `--strip-threshold=<sizeinbytes>` parameter. |
 | `boot-log` | Enable boot logging. You also may need to change the start type of the driver service (`irpmndrv`) to appropriate value. `irpmonc` does not do that. |
 | `save-settings` | Instructs the driver to save new settings into registry to preserve them accross system reboots or driver unloads. |
 
+It is also possible to change the maximum amount of data that can be associated with each request. Use `--strip-threshold=<number>` to do that. By default, the threshold is set to 1024 (bytes).
+
 Global driver settings are automatically displayed by `irpmonc` on the standard error output during its startup, unless a file-based input is specified.
+
+## Loading and Unloading Driver
+
+`irpmonc` is also capable of loading or unloading the IRPMon driver through starting or stopping its service. The load attempt is made just after the command-line is parsed (thus, before any other action); the driver may be then unloaded as one of the last actions performed by the application before its termination.
+
+Use one of the following switches to manipulate with the driver:
+- `--load[=<service>]` to load the driver on application startup. You may optionally specify driver service name, `irpmndrv` is the default.
+- `--unload[=<service>]` to unload the driver on application exit. You may optionally specify driver service name, `irpmndrv` is the default.
+
+## Stopping Other Instances
+
+When an instance of `irpmonc` is connected to the driver (either locally, or via a network), it starts collecting events in sort of an infinite loop. Since `irpmonc` is a console application, the `CTRL+C` key combination can be used to stop it. The application handles the signal, so it exits in an orderlz fashion.
+
+Another possibility of a nice termination is implemented through the `--stop[=<PID>]` command. When `irpmonc` sees it on its command-line, it either
+- sends a termination signal to all existing `irpmonc` instances if no PID is specified, or
+- sends the termination signal to an instance specified by the PID argument.
 
 ## Example
 
