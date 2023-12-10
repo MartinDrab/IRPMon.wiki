@@ -108,5 +108,18 @@ Another possibility of a nice termination is implemented through the `--stop[=<P
 - sends a termination signal to all existing `irpmonc` instances if no PID is specified, or
 - sends the termination signal to an instance specified by the PID argument.
 
-## Example
+## Example: Logging during boot
+
+For example, to sniff the driver `\Driver\iaLPSS2_UART2_ADL` during the boot procedure, we would run the following:
+```
+irpmonc.exe --input=D:\\.\irpmndrv  --hook-driver=ICD:\Driver\iaLPSS2_UART2_ADL --boot-log=1 --save-settings=1
+```
+
+The `--input=D:\\.\irpmndrv` denotes we'll use the local instance of the driver. The `--hook-driver=ICD:\Driver\iaLPSS2_UART2_ADL` section specifies the driver of interest and sets up recording of **I**RP, IRP**C**omplete, with **D**ata for the driver called `\Driver\iaLPSS2_UART2_ADL`.  Finally, the `--boot-log=1` setting specifies that we want to record during the boot procedure and `--save-settings=1` writes the settings to the registry. The logs are written to `C:\Windows\`, named like `IRPMon-2023-12-08 05-34-35.log`. The log is written periodically, but may appear to be zero length shortly after the boot procedure. To ensure this log is flushed to the disk, it's best to reboot.
+
+The above command will set up a log that begins recoring at each boot, to disable the logging run the command:
+```
+irpmonc.exe --input=D:\\.\irpmndrv  --unhook-driver=\Driver\iaLPSS2_UART2_ADL --boot-log=0 --save-settings=1 
+```
+This does not prevent any currently unwritten events from being written to the disk.
 
