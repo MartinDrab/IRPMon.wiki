@@ -45,4 +45,5 @@ To fool the driver handling the direct upper device, the proxy device created by
 * sector size,
 * alignment requirements.
 
-
+## Logging during boot
+To set up logging of events that happen during the boot procedure of the computer. Use the GUI to set the drivers' startup to 'boot'. Use the command line tool to write the desired settings to the registry, that way when the driver is initialised early on in the boot process, it'll know what configuration to load and record events even before the desktop is started.
